@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header">
+                <div class="logo">
+                    <i class="fa-solid fa-message logo-image"></i>
+                    <span class="logo-text">My learning journal</span>
+                </div>
+                <nav>
+                    <i class="fa-solid fa-bars hamburger" onclick="openSidePanel()"></i>
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About Me</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main class="featured-blog">
+        <div class="container">
+            <a href="featured-article.html">
+                <div class="featured-blog-text">
+                    <p class="blog-date">JULY 23, 2022</p>
+                    <h1 class="featured-blog-title">My new journey as a bootcamp student.</h1>
+                    <p class="featured-blog-description">After several months of learning in the Frontend Developer Career Path, I've made the big jump over to the Bootcamp to get expert code reviews of my Solo Projects projects and meet like-minded peers.</p>
+                </div>
+            </a>
+        </div>
+    </main>
+    <section class="suggested-blogs">
+        <div class="container">
+            <div class="blog-previews">
+                <div class="blog-previews-list">
+                    <div class="blog-preview">
+                        <img class="blog-image" src="https://images.unsplash.com/photo-1502904550040-7534597429ae?q=80&w=1100&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+                        <p class="blog-date">July 23, 2022</p>
+                        <h2 class="blog-title">Blog one</h2>
+                        <p class="blog-description">I'm excited to start a new learning journey as a Scrimba Bootcamp student! After several months of learning in the Frontend Developer Career Path.</p>
+                    </div>
+                    <div class="blog-preview">
+                        <img class="blog-image" src="https://images.unsplash.com/photo-1484069560501-87d72b0c3669?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+                        <p class="blog-date">July 23, 2022</p>
+                        <h2 class="blog-title">Blog one</h2>
+                        <p class="blog-description">I'm excited to start a new learning journey as a Scrimba Bootcamp student! After several months of learning in the Frontend Developer Career Path.</p>
+                    </div>
+                    <div class="blog-preview">
+                        <img class="blog-image" src="https://images.unsplash.com/photo-1541413807941-677a5eea6694?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+                        <p class="blog-date">July 23, 2022</p>
+                        <h2 class="blog-title">Blog one</h2>
+                        <p class="blog-description">I'm excited to start a new learning journey as a Scrimba Bootcamp student! After several months of learning in the Frontend Developer Career Path.</p>
+                    </div>
+                </div>
+                <p class="view-more">view more</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="disclaimers">
+                <p class="footer-title">My Learning Journal</p>
+                <p class="copyright">Copyright ©2022</p>
+            </div>
+        </div>
+    </footer>
+    <div class="side-panel" id="side-panel">
+        <i class="fa-solid fa-xmark close-btn" onclick="closeSidePanel()"></i>
+        <nav class="side-panel-nav">
+            <a href="index.html">home</a>
+            <a href="about.html">about</a>
+        </nav>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
